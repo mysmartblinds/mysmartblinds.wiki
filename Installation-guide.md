@@ -36,7 +36,7 @@ Further information can be found on the [espressif webpage](https://docs.espress
 
 The device is a replacement of the pearl chain drive, mount it like shown on the picture:
 
-![Device mounted](https://github.com/mysmartblinds/mysmartblinds/blob/main/images/device_mounted.png)
+![Device mounted](https://github.com/mysmartblinds/mysmartblinds/blob/master/images/device_mounted.png)
 
 ## Device configuration
 
